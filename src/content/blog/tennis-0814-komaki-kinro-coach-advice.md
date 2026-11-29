@@ -106,7 +106,7 @@ cardBgImage: "/images/tennis-0814-komaki-header.png"
 
 > **「漫然とやるのでなく、考えて工夫してやるのがいい」**
 
-球を打つだけ、動くだけ、ではなく、「なぜミスした？」「次はどうする？」と考えながら練習することの大切さを改めて感じました。
+球を打つだけ、動くだけ、ではなく、「なぜミスした？」「次はどうする？」と考えながら練習することが大切と教えてもらいました。
 
 ゲームでもビジネスでも同じですが、**意図を持って取り組む**ことが成長スピードを変えますね。
 
@@ -126,57 +126,11 @@ cardBgImage: "/images/tennis-0814-komaki-header.png"
 
 ---
 
-## テニス上達に役立つアイテム・サービス【アフィリエイト】
+## 練習に役立つグッズ
 
-> **📌 当ブログは一部アフィリエイトリンクを含みます。商品の購入によって、ブログ運営の支援になります。**
+今日は「スイングは自転車に乗るように体で覚えるもの」という話がありましたので、自転車を紹介します。
 
-### 🎾 おすすめテニスラケット
-
-コントロール重視で7割スイングを安定させたい方におすすめのラケットをご紹介します。
-
-<div class="affiliate-box">
-
-**【初中級者向け】Wilson CLASH 100**  
-しなりがあり、ミスショットを拾いやすい。7割スイングと相性抜群。  
-👉 [Amazonで見る](https://www.amazon.co.jp/s?k=Wilson+CLASH+100+テニスラケット&tag=YOUR_AFFILIATE_TAG)　｜　[楽天で見る](https://search.rakuten.co.jp/search/mall/Wilson+CLASH+100+テニスラケット/)
-
-</div>
-
-### 🎾 テニスシューズ
-
-安定したフットワークのためには、シューズ選びも重要です。
-
-<div class="affiliate-box">
-
-**【オールコート対応】ASICS GEL-RESOLUTION**  
-クッション性と安定性のバランスが良く、長時間プレーでも疲れにくい。  
-👉 [Amazonで見る](https://www.amazon.co.jp/s?k=ASICS+GEL-RESOLUTION+テニスシューズ&tag=YOUR_AFFILIATE_TAG)　｜　[楽天で見る](https://search.rakuten.co.jp/search/mall/ASICS+GEL-RESOLUTION+テニスシューズ/)
-
-</div>
-
-### 🎾 テニス上達DVD・書籍
-
-「考えて工夫する」プレーを深めるための参考書籍。
-
-<div class="affiliate-box">
-
-**「テニス 戦術の教科書」**  
-ラリー中の考え方、配球の戦略が体系的にまとめられています。  
-👉 [Amazonで見る](https://www.amazon.co.jp/s?k=テニス+戦術+教科書&tag=YOUR_AFFILIATE_TAG)
-
-</div>
-
-### 🎾 テニスコート予約サービス
-
-当日予約も簡単！テニスコートを探すならこちら。
-
-<div class="affiliate-box">
-
-**【スポーツ施設予約】スポーツ予約.com / XPORT**  
-全国のスポーツ施設を検索・予約できるサービス。事前予約でコートを確保しよう。  
-👉 [詳細を見る](https://www.xport.ne.jp/)
-
-</div>
+<table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:504px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:240px"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a1f66e8.c4ae1403.5a1f66e9.ea76230c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprocycle-provros%2Fcitycyclep-266%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a1f66e8.c4ae1403.5a1f66e9.ea76230c/?me_id=1422853&item_id=10000006&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fprocycle-provros%2Fcabinet%2F10212086%2Fcity-cycle%2Fp266%2Fp266.jpg%3F_ex%3D240x240&s=240x240&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:248px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a1f66e8.c4ae1403.5a1f66e9.ea76230c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprocycle-provros%2Fcitycyclep-266%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">＼ 楽天週間ランキング1位／ 高評価★4.2 シティサイクル 折りたたみ自転車 26インチ 折り畳み シマノ 6段変速ギア ママチャリ シティバイク カゴ・カギ・ライト 付き プレゼント PROVROS プロブロス 【商品1年保証】 P-266</a><br><span >価格：19,980円～（税込、送料別)</span> <span style="color:#BBB">(2026/11/29時点)</span></p><div style="margin:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a1f66e8.c4ae1403.5a1f66e9.ea76230c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprocycle-provros%2Fcitycyclep-266%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://static.affiliate.rakuten.co.jp/makelink/rl.svg" style="float:left;max-height:27px;width:auto;margin-top:0" ></a><a href="https://hb.afl.rakuten.co.jp/ichiba/5a1f66e8.c4ae1403.5a1f66e9.ea76230c/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fprocycle-provros%2Fcitycyclep-266%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ==" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><div style="float:right;width:41%;height:27px;background-color:#bf0000;color:#fff!important;font-size:12px;font-weight:500;line-height:27px;margin-left:1px;padding: 0 12px;border-radius:16px;cursor:pointer;text-align:center;"> 楽天で購入 </div></a></div></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
 
 ---
 
