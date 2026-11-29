@@ -30,7 +30,7 @@ cardBgImage: "/images/tennis-0820-noon-training-axis-arm-coach-mind-header.png"
 
 ## 3. 軸を意識する
 
-体重が後ろに乗ったら、次は「軸」。
+膝を足先より後ろにできたら、次は「軸」。
 
 **ポイント：軸を意識することで、腕とラケットが自然に振り出される。**
 
