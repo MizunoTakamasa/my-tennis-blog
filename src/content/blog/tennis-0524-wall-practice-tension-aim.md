@@ -74,8 +74,8 @@ headerBgImage: "/images/Boy_performing_tennis_forehand_shot_202605252220.jpeg"
 
 **2つの高さを使い分け** ました。
 
-- **低い狙い** ：ネットの少し上
-- **高い狙い** ：ベースラインより1歩後ろに届く高さ
+- **低い狙い** ：ネットより、30cmぐらい高い位置
+- **高い狙い** ：ネットから、60cmぐらい高い位置。
 
 ここで重要な発見があります。 **高い方を狙う時** 、
 
@@ -136,10 +136,3 @@ headerBgImage: "/images/Boy_performing_tennis_forehand_shot_202605252220.jpeg"
 <!-- ▲▲▲ 楽天アフィリエイト：壁打ち・ターゲット練習 ▲▲▲ -->
 
 ---
-
-## 関連記事
-
-- [テニス『ボレー感覚でストロークを打つ』戦略｜戻りながら打つ感覚をボレーで掴み、ストロークに引っ張る（5/23）](/blog/tennis-0523-volley-feel-for-stroke/)
-- [テニスレッスン｜2人コーチ×8人生徒の良い面・悪い面｜遠いボール練習ができない問題（5/23）](/blog/tennis-0523-lesson-2coaches-8students/)
-- [テニスのスイング安定｜『腕でテイクバックしない』軸足90度＋顔は正面のひねり（5/22）](/blog/tennis-0522-no-arm-takeback-headspeed/)
-- [日曜レッスンが的を射ていた｜バック前突っ込み改善と、質問できないレッスンを辞めた話（5/20）](/blog/tennis-0520-new-lesson-encounter/)
