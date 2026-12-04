@@ -143,10 +143,3 @@ headerBgImage: "/images/Teenage_boys_practicing_tennis_c%E2%80%A6_202605261334.j
 <!-- ▲▲▲ 楽天アフィリエイト：球出し機・自主練習器具 ▲▲▲ -->
 
 ---
-
-## 関連記事
-
-- [テニスのスイング安定｜『腕でテイクバックしない』軸足90度＋顔は正面のひねりで、素振りのヘッドスピードが上がった（5/22）](/blog/tennis-0522-no-arm-takeback-headspeed/)
-- [日曜レッスンが的を射ていた｜バック前突っ込み改善と、質問できないレッスンを辞めた話（5/20）](/blog/tennis-0520-new-lesson-encounter/)
-- [テニス体験レッスン｜1軒目で受けた『目から鱗』の6つの指摘と、2軒目で実践した1日（5/17）](/blog/tennis-0517-trial-lesson-6points/)
-- [テニスサークル2度目の参加｜1ヶ月の練習で成長した自分（5/16）](/blog/tennis-0516-circle-second-time/)
