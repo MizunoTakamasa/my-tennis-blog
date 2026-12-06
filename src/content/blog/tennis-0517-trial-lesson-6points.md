@@ -1,12 +1,12 @@
 ---
-title: "テニス体験レッスン｜1軒目で受けた『目から鱗』の6つの指摘と、2軒目で実践した1日｜2026.05.17"
-description: "今日は体験レッスンを2軒はしご。指摘をくれたのは1軒目だけで、2軒目はその指摘を黙々と実践する場になった。『ボールに近づくのではなく寄る』『止まって縦に振る』『打ちながら戻る』『左足のつく位置で打点を決める』『左足の跳ね返る力で戻る』『低いボールはお尻を引く』。フォアハンドが動作として繋がる感覚を初めて言語化できた1日の振り返り。"
+title: "テニス体験レッスン｜1軒目で受けた『目から鱗』の5つの指摘と、2軒目で実践した1日｜2026.05.17"
+description: "今日は体験レッスンを2軒はしご。指摘をくれたのは1軒目だけで、2軒目はその指摘を黙々と実践する場になった。『止まって縦に振る』『打ちながら戻る』『左足のつく位置で打点を決める』『左足の跳ね返る力で戻る』『低いボールはお尻を引く』。フォアハンドが動作として繋がる感覚を初めて言語化できた1日の振り返り。"
 pubDate: "2026-05-17"
 cardBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.jpeg"
 headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.jpeg"
 ---
 
-# テニス体験レッスン｜1軒目で受けた『目から鱗』の6つの指摘と、2軒目で実践した1日
+# テニス体験レッスン｜1軒目で受けた『目から鱗』の5つの指摘と、2軒目で実践した1日
 
 今日（5月17日）は、 **体験レッスンを2軒** はしごしてきました。
 
@@ -14,37 +14,20 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 1軒目のコーチに指摘された内容は、どれも本当に **目から鱗** 。
 
-特にストロークが、 **スイングが戻るの準備ということを** 、初めて言葉で受け取れました。
+特にストロークについてです。 **スイングが戻ることの準備ということを** 初めて言われ、衝撃を受けました。
 
-その6つの指摘を、忘れないうちに整理して残します。
+その5つの指摘を、忘れないうちに整理して残します。
 下記が一軒目のコートです。
 
 ![テニス体験レッスン会場](/images/260517092618195.JPG)
 ![テニス体験レッスン会場](/images/260517092622616.JPG)
 
 
-![テニス体験レッスン2軒で受けた目から鱗の6つの指摘](/images/tennis-0517-cover.png)
+![テニス体験レッスン2軒で受けた目から鱗の5つの指摘](/images/tennis-0517-cover.png)
 
 ---
 
-## ① ボールに『寄る』感じ。『近づく』ではない。
-
-> **ボールに近づくのではなく、ボールに『寄る』。**
-
-「近づく」と「寄る」、日本語としては似ていますが、 **動作はまったく違う** 。
-
-- **近づく** ：脚で距離を詰めにいく。腕でボールを迎えにいく。
-- **寄る** ：体を **ボールの横** に置く。打点に対して **自分の位置を合わせにいく** 。
-
-「近づく」と思って動くと、 **ボールを追いかけて手で打つ** 動きになる。「寄る」と意識すると、 **ボールの横に立って体で打つ** 動きになる。
-
-たった1文字の言い換えで、ステップの質が変わりました。
-
-![ボールに『寄る』vs『近づく』の違い](/images/tennis-0517-yoru-vs-chikadu.png)
-
----
-
-## ② 止まって、縦に振る。『縦』の反動で戻れる。
+## ① 止まって、縦に振る。『縦』の反動で戻れる。
 
 次の指摘は衝撃でした。
 
@@ -66,17 +49,17 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 ---
 
-## ③ 打ちながら戻る。ショットを動作の一部にする。
+## ② 振りながら戻る。ショットを戻りの動作の一部にする。
 
-3つ目で、視界が一気に開けました。
+2つ目で、視界が一気に開けました。
 
 > **打ち終わってから戻るのではなく、打ちながら戻る。ショットを動作の一部にする。**
 
-ショットを **「点」** として捉えると、 **打つ → 止まる → 戻る** の3アクションになる。これは [打つ→戻る→構えるが1セット（5/8）](/blog/tennis-0508-recovery-splitstep-footwork/) で意識してきた構造でもあります。
+ショットを **「点」** として捉えると、 **止まる →　打つ 　→ 　戻る** の3アクションになる。これは [打つ→戻る→構えるが1セット（5/8）](/blog/tennis-0508-recovery-splitstep-footwork/) で意識してきた構造でもあります。
 
-でも今日の指摘は、 **「戻る」の作り方** をもう一歩深く教えてくれました。
+でも今日の指摘は、 **「打つ」の中に「戻る」が重なっていることを示し、3アクションでなく、2アクションであることを示しています。**
 
-戻る前
+### 戻る前の絵
 ![打つ戻る前](/images/Male_tennis_player_sprinting_bac…_202605212047.jpeg) 
 
 これまでの僕の「戻る」は、 **打ち終わってから意識して戻る** 動き。だから、
@@ -106,13 +89,13 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 ---
 
-## ④ フォアの打点は『左足のつく位置』で決まる。
+## ③ フォアの打点は『左足のつく位置』で決まる。
 
 1軒目の体験レッスンを終えたあと、 **同じ1軒目の別のコーチ** に、自分から悩みを話してみました。
 
 > 「ボールに寄っていったときに、 **打点がズレてしまう** んです」
 
-その回答として、 **自分の身体感覚にここまで噛み合う言葉** をもらえたのはとてもうれしいことでした。これこそ、本当の意味で **衝撃** 。
+その回答として、フォアの打点は『左足のつく位置』で決まる。 **自分の身体感覚にここまで噛み合う言葉** をもらえたのはとてもうれしいことでした。これこそ、本当の意味で **衝撃** 。
 
 > **フォアハンドの場合、軸足（右足）を決めた後の『左足のつく位置』で、ボールの打点が決まる。**
 
@@ -124,7 +107,7 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 つまり、 **打点は、左足の置き場所で決まる** 。
 
-[フォアの前突っ込み＋正確なステップ（5/13）](/blog/tennis-0513-forehand-accurate-steps/) で「正確なステップが大事」と気づいていましたが、 **左足の踏み込み位置 ＝ 打点** という言語化は今日が初めて。
+[フォアの前突っ込み＋正確なステップ（5/13）](/blog/tennis-0513-forehand-accurate-steps/) で「正確なステップが大事」と気づいていましたが、 **左足の踏み込み位置 ＝ 打点** という話は目から鱗でした。
 
 これがわかると、
 
@@ -137,7 +120,7 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 ---
 
-## ⑤ 左足の『跳ね返る力』とは。膝を前に出さず、反動を体で受ける。
+## ④ 左足の『跳ね返る力』とは。膝を前に出さず、反動を体で受ける。
 
 ②と④で出てきた「左足の跳ね返り」。その **正しい作り方** も指導されました。
 
@@ -159,7 +142,7 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 ---
 
-## ⑥ 低いボールは『お尻を引いて』スイング。
+## ⑤ 低いボールは『お尻を引いて』スイング。
 
 最後がこれ。
 
@@ -187,38 +170,36 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 ---
 
-## ⑦ 6つの指摘を1つのフローにすると
+## ⑥ 5つの指摘を1つのフローにすると
 
-1軒目で **言われた6つの指摘** を2軒目で実践してみると、 **軸足は飛んでくるボールに対してアバウトに、踏み込み足で微調整** ということがわかってから、軸足が **大胆に踏めるように** なって、今までは力のなかったストロークに **力が乗るようになっていて** 、びっくりした。
+1軒目で **言われた5つの指摘** を2軒目で実践してみると、 **軸足は飛んでくるボールに対してアバウトに、踏み込み足で微調整** ということがわかってから、軸足が **大胆に踏めるように** なって、今までは力のなかったストロークに **力が乗るようになっていて** 、びっくりした。
 
 | # | 指摘 | フローの中での位置 |
 |---|---|---|
-| ① | ボールに『寄る』 | スタート：体の位置決め |
-| ② | 右足を飛んでくるボールに対してアバウトに決めて、左足のつく位置でより近い打点を決める | セット：軸足→左足の順 |
-| ③ | 膝を前に出さない。戻るための反動を受けるには姿勢のいい状態（頭が前に無い） | セット：姿勢条件 |
-| ④ | 低いボールはお尻を引く | セット：低ボール時の姿勢 |
-| ⑤ | 止まって、縦に振る | スイング：反動を作る |
-| ⑥ | 打ちながら戻る | リカバリー：反動で戻る |
+| ① | 右足を飛んでくるボールに対してアバウトに決めて、左足のつく位置でより近い打点を決める | セット：軸足→左足の順 |
+| ② | 膝を前に出さない。戻るための反動を受けるには姿勢のいい状態（頭が前に無い） | セット：姿勢条件 |
+| ③ | 低いボールはお尻を引く | セット：低ボール時の姿勢 |
+| ④ | 止まって、縦に振る | スイング：反動を作る |
+| ⑤ | 振りながら戻る | リカバリー：反動で戻る |
 
-> **寄る → 軸足 → 左足（＝打点）→ 姿勢を作る（膝・頭・胸／低ければお尻）→ 止まって縦に振る → 反動で戻る。**
+> **軸足 → 左足（＝打点）→ 姿勢を作る（膝・頭・胸／低ければお尻）→ 止まって縦に振る → 反動で戻る。**
 
 これが、フォアハンドの **1サイクル** 。今日の1軒目の体験レッスンで初めて、 **止まって縦振りで、反動で戻る** がわかり、2軒目で実践してみた。
 
-![フォアハンドの1サイクル｜6つの指摘を1つの流れに](/images/tennis-0517-summary.png)
+![フォアハンドの1サイクル｜5つの指摘を1つの流れに](/images/tennis-0517-summary.png)
 
 ---
 
-## ⑧ 明日からの練習テーマ
+## ⑦ 明日からの練習テーマ
 
-今日の6つの指摘を、明日からの練習に落とし込みます。
+今日の5つの指摘を、明日からの練習に落とし込みます。
 
-1. **ボールに『寄る』意識** ：横に置く、迎えにいかない
-2. **右足は来るボールにアバウトに決める** ：軸足はまず大胆に置く
-3. **左足の踏み込み位置で打点を決める** ：足元から打点を作る
-4. **膝を前に出さない。戻るための反動を受けるには姿勢のいい状態（頭が前に無い）** ：突っ込まない姿勢を作る
-5. **低いボールはお尻を引く** ：膝を曲げるのではなく股関節を折る
-6. **止まって、縦に振る** ：反動を生むスイングを意識する
-7. **打ちながら戻る** ：戻る動作はスイングの中に組み込む
+1. **右足は来るボールにアバウトに決める** ：軸足はまず大胆に置く
+2. **左足の踏み込み位置で打点を決める** ：足元から打点を作る
+3. **膝を前に出さない。戻るための反動を受けるには姿勢のいい状態（頭が前に無い）** ：突っ込まない姿勢を作る
+4. **低いボールはお尻を引く** ：膝を曲げるのではなく股関節を折る
+5. **止まって、縦に振る** ：反動を生むスイングを意識する
+6. **振りながら戻る** ：戻る動作はスイングの中に組み込む
 
 ---
 
@@ -226,28 +207,21 @@ headerBgImage: "/images/Teenage_boy_performing_tennis_ba%E2%80%A6_202605271049.j
 
 最後に1つだけ。
 
-> **ボールのヒットは、一連の動作の一部。**
+> **ボールのヒットは、戻る動作の一部。**
+
+止まる、戻るがテニスの動き。
 
 今回は、1軒目で『教わり』、2軒目で『落としこんだ』一日になった。明日からの練習方法は、今回の気づきを覚えるものになりそうです。
 
-### 関連商品：『縦振り＋左足の反動』を作る下半身トレーニング
+### 関連商品：自分のフォームを映像で確認するなら
 
-「左足の跳ね返る力」「縦振り＋反動で戻る」を支えるのは、 **下半身の瞬発力と股関節の柔軟性** 。アジリティラダーで、毎日 **15分の昼トレ** から始めるのが効率的です。
+フォームの改善を加速するには、 **自分のスイングを映像で見ること** が一番。AI追尾カメラがあれば、1人の練習でも **全自動で自分を追い続けて録画** してくれます。
 
-<!-- ▼▼▼ 楽天アフィリエイト：アジリティラダー／下半身トレーニング ▼▼▼ -->
-<table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:504px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:240px"><a href="https://hb.afl.rakuten.co.jp/ichiba/53c8eae3.823a2434.53c8eae4.2e1fac96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamusubineiro%2F4xml5ecqmtugl5uo5fk4sbitwy%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/53c8eae3.823a2434.53c8eae4.2e1fac96/?me_id=1440652&item_id=10002591&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fhanamusubineiro%2Fcabinet%2F13187883%2F5883900_4.jpg%3F_ex%3D240x240&s=240x240&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:248px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/53c8eae3.823a2434.53c8eae4.2e1fac96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamusubineiro%2F4xml5ecqmtugl5uo5fk4sbitwy%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">イエスフォーオール(Yes4All) ラダートレーニング アジリティラダー トレーニングラダー スピードラダー 練習用品 瞬発力 敏捷性 8段 12段</a><br><span >価格：2,102円（税込、送料無料)</span> <span style="color:#BBB">(2026/5/17時点)</span></p><div style="margin:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/53c8eae3.823a2434.53c8eae4.2e1fac96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamusubineiro%2F4xml5ecqmtugl5uo5fk4sbitwy%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://static.affiliate.rakuten.co.jp/makelink/rl.svg" style="float:left;max-height:27px;width:auto;margin-top:0" ></a><a href="https://hb.afl.rakuten.co.jp/ichiba/53c8eae3.823a2434.53c8eae4.2e1fac96/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fhanamusubineiro%2F4xml5ecqmtugl5uo5fk4sbitwy%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ==" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><div style="float:right;width:41%;height:27px;background-color:#bf0000;color:#fff!important;font-size:12px;font-weight:500;line-height:27px;margin-left:1px;padding: 0 12px;border-radius:16px;cursor:pointer;text-align:center;"> 楽天で購入 </div></a></div></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
-<!-- ▲▲▲ 楽天アフィリエイト：アジリティラダー ▲▲▲ -->
+<!-- ▼▼▼ 楽天アフィリエイト：カメラ ▼▼▼ -->
+<table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:504px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:240px"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a0b8281.a7d16f97.5a0b8282.a7e3d7cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fydsproshop%2F6971889230663%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/5a0b8281.a7d16f97.5a0b8282.a7e3d7cb/?me_id=1387118&item_id=10000260&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fydsproshop%2Fcabinet%2F6971889230663-1.jpg%3F_ex%3D240x240&s=240x240&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:248px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a0b8281.a7d16f97.5a0b8282.a7e3d7cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fydsproshop%2F6971889230663%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">OBSBOT Tail 2 AI搭載 PTZR 4K ライブプロダクションカメラ NDI搭載</a><br><span >価格：225,780円（税込、送料別)</span> <span style="color:#BBB">(2026/12/6時点)</span></p><div style="margin:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/5a0b8281.a7d16f97.5a0b8282.a7e3d7cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fydsproshop%2F6971889230663%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://static.affiliate.rakuten.co.jp/makelink/rl.svg" style="float:left;max-height:27px;width:auto;margin-top:0" ></a><a href="https://hb.afl.rakuten.co.jp/ichiba/5a0b8281.a7d16f97.5a0b8282.a7e3d7cb/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fydsproshop%2F6971889230663%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ==" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><div style="float:right;width:41%;height:27px;background-color:#bf0000;color:#fff!important;font-size:12px;font-weight:500;line-height:27px;margin-left:1px;padding: 0 12px;border-radius:16px;cursor:pointer;text-align:center;"> 楽天で購入 </div></a></div></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
+<!-- ▲▲▲ 楽天アフィリエイト：カメラ ▲▲▲ -->
 
 ---
-
-## 関連記事
-
-- [テニスサークル2度目の参加｜1ヶ月で見えた成長と次の課題（5/16）](/blog/tennis-0516-circle-second-time/)
-- [テニス歴30年で気づいた『本当の意味でステップを知らなかった』（5/14）](/blog/tennis-0514-knew-not-the-steps/)
-- [テニスのフォアが前に突っ込む問題と『正確なステップ』の昼トレ（5/13）](/blog/tennis-0513-forehand-accurate-steps/)
-- [テニスのフォアハンドも『体を止める』が正解（5/10）](/blog/tennis-0510-stop-body-forehand/)
-- [テニスは『打つ→戻る→構える』までが1セット（5/8）](/blog/tennis-0508-recovery-splitstep-footwork/)
-- [股関節の使い方でフォームが変わる（5/8）](/blog/tennis-0508-hip-joint/)
 
 ---
 
