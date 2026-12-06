@@ -132,12 +132,6 @@ headerBgImage: "/images/ChatGPT%20Image%202026%E5%B9%B45%E6%9C%8830%E6%97%A5%202
 
 ---
 
-## 関連記事
-
-- [テニス上達ノート｜バックは腕が肩に上がるまで体を回転させない〜壁打ちの気づき（5/5）](/blog/tennis-0506-kabeuchi-back-no-rotation/)
-- [スプリットステップのタイミング｜壁打ちで掴む（5/4）](/blog/tennis-0504-kabeuchi-splitstep-timing/)
-- [サーブで「胸を張る」（5/3）](/blog/tennis-0503-serve-warikoshi/)
-
 ---
 
 *※ この記事は壁打ち練習中の主観的な気づきメモです。フォームの専門的な指導は、信頼できるコーチにご相談ください。*
