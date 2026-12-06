@@ -85,11 +85,11 @@ headerBgImage: "/images/Boys_tennis_forehand_comparison_%E2%80%A6_202605281005.j
 - 構えたとき、 **腕は脱力**
 - 下半身（特に股関節）から動き始める
 - 体の回転が **腕に伝わって、勝手に振られる**
-- 腕は **「持っているだけ」** で、力は入れない
+- 腕は **「ラケットを持っているだけ」** で、力は入れない
 
 これが **下半身リードのスイング** 。腕で「振る」のではなく、下半身で **「振らされる」** 感覚です。
 
-> **腕が主役を降りた瞬間、テニスが楽になる。**
+> **腕が主役を降りた瞬間、テニスは疲れなくなる。**
 
 ---
 
@@ -127,7 +127,7 @@ headerBgImage: "/images/Boys_tennis_forehand_comparison_%E2%80%A6_202605281005.j
 | # | 気づき | 内容 |
 |---|---|---|
 | ① | 「疲れない」の正体 | 腕→下半身に **疲れる場所が移った** だけ |
-| ② | 力感なく振る | 下半身リードで **腕は持っているだけ** |
+| ② | 力感なく振る | 下半身リードで **腕はラケットを持っているだけ** |
 
 ---
 
@@ -142,21 +142,16 @@ headerBgImage: "/images/Boys_tennis_forehand_comparison_%E2%80%A6_202605281005.j
 
 明日の壁打ちでも、 **菅楓華選手のなめらかなスイング** をイメージしながら、 **力感なく振る** 練習を続けます。
 
-### 関連商品：自宅で下半身を起こすなら
+### 関連商品：自宅で下半身リードをするために、
 
 下半身リードを定着させるには、 **自宅での下半身トレーニング** が最短です。私が使っているのは **レジスタンスバンド（トレーニングチューブ）** 。お尻・太もも・股関節周りを **狭いスペースで効率的に** 鍛えられるので、テレビを見ながらでもできます。
 
-<!-- ▼▼▼ 楽天アフィリエイト：レジスタンスバンド／トレーニングチューブ ▼▼▼ -->
-<table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:504px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:240px"><a href="https://hb.afl.rakuten.co.jp/ichiba/539c01c2.24b0568a.539c01c3.907d63ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproiron%2Fpro-zld%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/539c01c2.24b0568a.539c01c3.907d63ff/?me_id=1421532&item_id=10000252&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fproiron%2Fcabinet%2F10654067%2F1.jpg%3F_ex%3D240x240&s=240x240&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:248px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/539c01c2.24b0568a.539c01c3.907d63ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproiron%2Fpro-zld%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">PROIRON レジスタンスバンド 抵抗バンド フィットネスチューブ トレーニング バンド 天然ラテックス製 トレーニングチューブ 懸垂補助 破損を防ぐために厚く</a><br><span >価格：699円～（税込、送料無料)</span> <span style="color:#BBB">(2026/5/9時点)</span></p><div style="margin:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/539c01c2.24b0568a.539c01c3.907d63ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproiron%2Fpro-zld%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://static.affiliate.rakuten.co.jp/makelink/rl.svg" style="float:left;max-height:27px;width:auto;margin-top:0" ></a><a href="https://hb.afl.rakuten.co.jp/ichiba/539c01c2.24b0568a.539c01c3.907d63ff/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fproiron%2Fpro-zld%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ==" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><div style="float:right;width:41%;height:27px;background-color:#bf0000;color:#fff!important;font-size:12px;font-weight:500;line-height:27px;margin-left:1px;padding: 0 12px;border-radius:16px;cursor:pointer;text-align:center;"> 楽天で購入 </div></a></div></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
-<!-- ▲▲▲ 楽天アフィリエイト：レジスタンスバンド ▲▲▲ -->
+<!-- ▼▼▼ 楽天アフィリエイト：ゴルフ下半身リード ▼▼▼ -->
+<table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:504px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:240px"><a href="https://hb.afl.rakuten.co.jp/ichiba/444bd0cd.27085aaa.444bd0ce.5ee2c2b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvaboo%2Fva8269347483u30%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/444bd0cd.27085aaa.444bd0ce.5ee2c2b0/?me_id=1273418&item_id=17508564&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fvaboo%2Fcabinet%2Fitems%2Fbk0435%2Fim250403022128.jpg%3F_ex%3D240x240&s=240x240&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:248px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/444bd0cd.27085aaa.444bd0ce.5ee2c2b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvaboo%2Fva8269347483u30%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">【中古】スイングがみるみる安定下半身リードを覚える！ ゴルフ上達のトリセツ/ALBA（ムック）</a><br><span >価格：504円（税込、送料無料)</span> <span style="color:#BBB">(2026/12/6時点)</span></p><div style="margin:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/444bd0cd.27085aaa.444bd0ce.5ee2c2b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvaboo%2Fva8269347483u30%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://static.affiliate.rakuten.co.jp/makelink/rl.svg" style="float:left;max-height:27px;width:auto;margin-top:0" ></a><a href="https://hb.afl.rakuten.co.jp/ichiba/444bd0cd.27085aaa.444bd0ce.5ee2c2b0/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fvaboo%2Fva8269347483u30%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ==" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><div style="float:right;width:41%;height:27px;background-color:#bf0000;color:#fff!important;font-size:12px;font-weight:500;line-height:27px;margin-left:1px;padding: 0 12px;border-radius:16px;cursor:pointer;text-align:center;"> 楽天で購入 </div></a></div></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
+<!-- ▲▲▲ 楽天アフィリエイト：ゴルフ下半身リード ▲▲▲ -->
 
 ---
 
-## 関連記事
-
-- [テニスの股関節｜パワー・フットワーク・ケガ予防を一気に変える『カラダのハブ』（5/8）](/blog/tennis-0508-hip-joint/)
-- [テニスは『打つ→戻る→構える』までが1セット｜スプリットステップとバック側フットワークの弱点（5/8）](/blog/tennis-0508-recovery-splitstep-footwork/)
-- [テニスは『メンタルの上に技術』がある｜未完成のフォアでも勝てた日（5/8）](/blog/tennis-0508-mental-over-technique/)
 
 ---
 
