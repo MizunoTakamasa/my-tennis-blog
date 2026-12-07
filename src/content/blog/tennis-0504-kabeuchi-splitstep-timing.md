@@ -52,7 +52,7 @@ cardBgImage: "/images/Tennis_player_backhand_technique%E2%80%A6_202606012159.jpe
 
 - フォアもバックも、これまで書いてきた **下半身リード→体の張り→ラケットがしなる** という感覚で打てるショットばかりになった
 
-「打つまでに時間がなければ、やりたいことはできない。それを作るのがスプリットステップ」——この一言に集約される練習だった。
+「打つまでに時間がなければ、やりたいことはできない。それを作るの第一歩がスプリットステップ」
 
 ---
 
@@ -102,7 +102,7 @@ cardBgImage: "/images/Tennis_player_backhand_technique%E2%80%A6_202606012159.jpe
 
 ## まとめ：今日の3つの収穫
 
-1. **やりたいスイングをするには、追いつく時間が要る**。その時間を作るのがスプリットステップ
+1. **やりたいスイングをするには、追いつく時間が要る**。その時間を作る第一歩がスプリットステップ
 2. **壁打ちでも、ボールが壁に当たった瞬間 ＝ 相手が打つ瞬間** と置き換えればタイミング練習ができる
 3. **早く準備できた時は、足を小刻みに動かして待つ**。止めるとミスになる
 
@@ -118,6 +118,6 @@ cardBgImage: "/images/Tennis_player_backhand_technique%E2%80%A6_202606012159.jpe
 - 壁打ちのフットワークドリル：スプリットステップ・左右・前後ドリル
 - サーブの体の使い方：腰の捻り、左足体重、肩甲骨を寄せる、胸を張る
 
-これらの「やりたい動き」をするために時間をつくりだすのが、 **スプリットステップ** だった、という今日の結論。
+これらの「やりたい動き」をするために時間をつくりだす第一歩が **スプリットステップ** だった、という今日の結論。
 
 <table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:280px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:128px"><a href="https://hb.afl.rakuten.co.jp/ichiba/537125a7.498fcca9.537125a8.4a1f022b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwaratoku-booshop%2Fz-diwog021%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIxMjh4MTI4IiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/537125a7.498fcca9.537125a8.4a1f022b/?me_id=1401009&item_id=10586848&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fwaratoku-booshop%2Fcabinet%2Fi131%2Fz-diwog021.jpg%3F_ex%3D128x128&s=128x128&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:136px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/537125a7.498fcca9.537125a8.4a1f022b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fwaratoku-booshop%2Fz-diwog021%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIxMjh4MTI4IiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">プリンス Prince OG021 S.EXPD PLS21／セット販売 数量6 OG021 TOP種目別スポーツテニスラケットグリップテープ</a><br><span >価格：2,270円（税込、送料別)</span> <span style="color:#BBB">(2026/5/4時点)</span></p></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
