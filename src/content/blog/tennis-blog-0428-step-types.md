@@ -118,9 +118,40 @@ cardBgImage: "/images/Tennis_footwork_fundamentals_exp%E2%80%A6_202606071916.jpe
 **メニュー例**
 
 - 両足2歩（マスごとに左右1歩ずつ）
+
+  ```
+  マス1    マス2    マス3
+  [ ]  →  [ ]  →  [ ]
+
+  マス1: 右足イン → 左足イン
+  マス2: 右足イン → 左足イン
+  マス3: 右足イン → 左足イン
+  ```
+
+  1マスに両足を入れてから次のマスへ進む動き。片足で次々と踏み抜くのではなく、1マスあたり「右・左」と2歩踏んで確実に進みます。ゆっくり丁寧に動けるので、初心者や正確なステップの習得に向いています。慣れてきたらテンポを上げて素早く動けるようになります。
+
 - 片足ケンケン
 - サイドステップ（横向きで通過）
 - イン-イン-アウト（マスに2歩、外に2歩）
+
+  ```
+  ← 進む方向
+
+  外  |マス|  外
+     |    |
+     ↑    
+     ラダー
+
+  カウント：
+  ① 右足 → マスに入る（イン）
+  ② 左足 → マスに入る（イン）
+  ③ 右足 → 外に出る（アウト）
+  ④ 左足 → 外に出る（アウト）
+     ↓
+  次のマスへ横移動して繰り返し
+  ```
+
+  ポイントは2歩イン → 2歩アウトのリズムで、ラダーを横に進みながら内側・外側を素早く切り替えること。サイドステップと重心移動の練習になります。
 
 ポイントは **接地時間を短く** すること。マスに足を置く時間を短くすればするほど、コートでの動き出しも速くなる。
 
@@ -133,6 +164,16 @@ cardBgImage: "/images/Tennis_footwork_fundamentals_exp%E2%80%A6_202606071916.jpe
 - フォア5回 → スプリット → バック5回 → スプリット
 - ベースラインの端から端までサイドステップ → 折り返し
 - 前後の動き（前ボレー → 後ろリターン）
+
+  ```
+  ネット
+    ↑
+  [ 前ボレー位置（サービスライン付近） ]
+         ↑ 前進        ↓ 後退
+  [ スタート位置（ベースライン付近） ]
+  ```
+
+  ベースライン付近でスプリットステップ（構え）→ **前に踏み込んでボレー動作** → **後ろに戻ってリターン体勢** を繰り返す。ボールなしでも、前後の切り替えリズムを体に染み込ませるのが目的。
 
 実際のラリーをイメージしながら動く。**スプリット → 移動 → 打つ → リカバリー** の流れを体に染み込ませる。
 
@@ -186,13 +227,13 @@ cardBgImage: "/images/Tennis_footwork_fundamentals_exp%E2%80%A6_202606071916.jpe
 
 ワイドに振られた時、ベースラインから3歩以上動かないと届かない時。サイドステップで間に合わない距離は、迷わずクロス。
 
-ただし、**最後の1歩はサイドステップに戻す**。クロスのまま打つと、体が開きすぎる。
+ただし、**最後の1歩はサイドステップに戻す**。クロスのまま打つと、ミスヒットする。
 
 ### Q. 後ろに下がる時に転びそうになる
 
 それは **ドロップステップ** ができていない可能性が高い。後ろに走る時、最初の1歩は必ず **片足を引いて、体を斜めにする**。
 
-いきなり後ろ向きに走ると、バランスが崩れる。ドロップ → クロス → 着地、の順を体に入れる。
+いきなり後ろ向きに走ると、バランスが崩れる。ドロップステップをしてから後ろに動き出す。
 
 ### Q. リカバリーを忘れる
 
@@ -200,7 +241,7 @@ cardBgImage: "/images/Tennis_footwork_fundamentals_exp%E2%80%A6_202606071916.jpe
 
 **「打ったらすぐ動く」** を口に出す（または頭の中で言う）。打ち終わった瞬間に、もう次の場所へ動き出している、という意識を作る。
 
-3回試合をやれば、習慣になる。
+続けていれば、習慣になる。
 
 ---
 
@@ -213,10 +254,8 @@ cardBgImage: "/images/Tennis_footwork_fundamentals_exp%E2%80%A6_202606071916.jpe
 
 「打ち方」を練習する人は多いけど、「動き方」を練習する人は意外と少ない。だからこそ、ステップ練習をやれば差がつく。
 
-ぼくも、ラダーを買って週2回やるようになってから、明らかに **試合中の動き出しが速く** なった。コートで打つ前の数分間、家でできる地味な練習。これが一番コスパいいと思う。
-
 ---
 
-*written by テニス日記管理人*
+練習前の数分間、ラダーでステップ練習をすれば、練習で動きがよくなるようである。ぜひ、購入します。
 
-<table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:280px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:128px"><a href="https://hb.afl.rakuten.co.jp/ichiba/53483a6a.d73cb6a8.53483a6b.13cf5a0b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftcconlineshop%2F10000028%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIxMjh4MTI4IiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/53483a6a.d73cb6a8.53483a6b.13cf5a0b/?me_id=1385805&item_id=10000028&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Ftcconlineshop%2Fcabinet%2F09288161%2Fcompass1658458016.jpg%3F_ex%3D128x128&s=128x128&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:136px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/53483a6a.d73cb6a8.53483a6b.13cf5a0b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftcconlineshop%2F10000028%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIxMjh4MTI4IiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">＼楽天ランキング1位／【現役トレーナーが監修】 トレーニングラダー ラダー トレーニング ラダートレーニング サッカー フットサル バスケット 野球 陸上 陸上競技 剣道 敏捷性 瞬発力 持ち運び 軽量 練習用品 小学生 初心者 子供 収納袋7m 13枚</a><br><span >価格：1,980円（税込、送料別)</span> <span style="color:#BBB">(2026/4/29時点)</span></p></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
+<table border="0" cellpadding="0" cellspacing="0"><tr><td><div style="border:1px solid #95a5a6;border-radius:.75rem;background-color:#FFFFFF;width:504px;margin:0px;padding:5px;text-align:center;overflow:hidden;"><table><tr><td style="width:240px"><a href="https://hb.afl.rakuten.co.jp/ichiba/53ba27d0.bf78d34e.53ba27d1.f9828901/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonips-vision%2Frdr0047101%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://hbb.afl.rakuten.co.jp/hgb/53ba27d0.bf78d34e.53ba27d1.f9828901/?me_id=1432852&item_id=10000055&pc=https%3A%2F%2Fthumbnail.image.rakuten.co.jp%2F%400_mall%2Fonips-vision%2Fcabinet%2F11518453%2F11795041%2F000.jpg%3F_ex%3D240x240&s=240x240&t=picttext" border="0" style="margin:2px" alt="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]" title="[商品価格に関しましては、リンクが作成された時点と現時点で情報が変更されている場合がございます。]"></a></td><td style="vertical-align:top;width:248px;display: block;"><p style="font-size:12px;line-height:1.4em;text-align:left;margin:0px;padding:2px 6px;word-wrap:break-word"><a href="https://hb.afl.rakuten.co.jp/ichiba/53ba27d0.bf78d34e.53ba27d1.f9828901/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonips-vision%2Frdr0047101%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;">【プロ指導者監修】【楽天ランキング1位】 ラダー トレーニング トレーニングラダー 子供 サッカー 3m 5m 7m コーン セット フットサル バスケット 野球 陸上 テニス 小学生 練習 器具 マーカーコーン プレート スポーツ 敏捷性</a><br><span >価格：1,980円～（税込、送料無料)</span> <span style="color:#BBB">(2026/12/12時点)</span></p><div style="margin:10px;"><a href="https://hb.afl.rakuten.co.jp/ichiba/53ba27d0.bf78d34e.53ba27d1.f9828901/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonips-vision%2Frdr0047101%2F&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ%3D%3D" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><img src="https://static.affiliate.rakuten.co.jp/makelink/rl.svg" style="float:left;max-height:27px;width:auto;margin-top:0" ></a><a href="https://hb.afl.rakuten.co.jp/ichiba/53ba27d0.bf78d34e.53ba27d1.f9828901/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fonips-vision%2Frdr0047101%2F%3Fscid%3Daf_pc_bbtn&link_type=picttext&ut=eyJwYWdlIjoiaXRlbSIsInR5cGUiOiJwaWN0dGV4dCIsInNpemUiOiIyNDB4MjQwIiwibmFtIjoxLCJuYW1wIjoicmlnaHQiLCJjb20iOjEsImNvbXAiOiJkb3duIiwicHJpY2UiOjEsImJvciI6MSwiY29sIjoxLCJiYnRuIjoxLCJwcm9kIjowLCJhbXAiOmZhbHNlfQ==" target="_blank" rel="nofollow sponsored noopener" style="word-wrap:break-word;"><div style="float:right;width:41%;height:27px;background-color:#bf0000;color:#fff!important;font-size:12px;font-weight:500;line-height:27px;margin-left:1px;padding: 0 12px;border-radius:16px;cursor:pointer;text-align:center;"> 楽天で購入 </div></a></div></td></tr></table></div><br><p style="color:#000000;font-size:12px;line-height:1.4em;margin:5px;word-wrap:break-word"></p></td></tr></table>
