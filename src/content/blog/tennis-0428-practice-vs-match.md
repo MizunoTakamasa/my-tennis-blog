@@ -118,7 +118,7 @@ cardBgImage: "/images/Tennis_footwork_fundamentals_exp%E2%80%A6_202606082038.jpe
 
 ---
 
-## ④ ぼくがやってること
+## ④ 自分がやるなら
 
 試合の前に決めるキーワードは、いつも1つ。
 
