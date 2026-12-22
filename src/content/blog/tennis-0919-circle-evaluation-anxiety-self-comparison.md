@@ -53,8 +53,6 @@ cardBgImage: "/images/tennis-0919-circle-evaluation-anxiety-self-comparison-head
 
 緊張やぎこちなさを「失敗」ではなく「**成長のサイン**」として受け取ると、同じ状況がむしろ楽しみに変わってくる。
 
-これは、超えたい自分へ向かうための金言ばかりだ。
-
 ---
 
 ## 今日の収穫：10往復ラリーが続いた
